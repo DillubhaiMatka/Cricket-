@@ -1,0 +1,49 @@
+.intro{margin-bottom:22px}
+      .features{gap:10px;margin-bottom:22px}
+      .feature{padding:11px 12px;gap:10px;min-height:58px;border-radius:17px}
+      .emoji{font-size:24px;flex-basis:32px}
+      .join{padding:18px 10px;border-radius:19px}
+      .footer{padding:18px 12px;margin-top:16px;border-radius:20px}
+      .footer-links{font-size:15px;gap:9px}
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="main-card">
+      <div class="avatar" aria-hidden="true">D<span class="check">✓</span></div>
+      <h1>Dillu Bhai 🏏 VIP 💎</h1>
+      <div class="members"><span class="dot"></span> VIP Telegram Community</div>
+      <p class="intro">Educational insights, chart study &amp; market analysis for learning purposes.</p>
+
+      <div class="features">
+        <div class="feature"><span class="emoji">📊</span><span>Daily Educational Market Analysis &amp; Study</span></div>
+        <div class="feature"><span class="emoji">💡</span><span>Technical Chart Breakdowns</span></div>
+        <div class="feature"><span class="emoji">🛡️</span><span>Free Telegram Community</span></div>
+      </div>
+
+      <a class="join" href="https://t.me/+Jg-QXZpLa3g2ZGVl" target="_blank" rel="noopener noreferrer">👉 Join Channel on Telegram<br>(Free)</a>
+      <p class="secure">🔒 Telegram invite link • Join for free</p>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-links">
+        <a href="#privacy">Privacy Policy</a><span>•</span>
+        <a href="#terms">Terms of Service</a><span>•</span>
+        <a href="#risk">Risk Disclaimer</a>
+      </div>
+      <div>Educational Learning Community</div>
+      <div class="rule"></div>
+      <div class="disclaimer" id="risk">Disclaimer: This community shares educational information only. We are not SEBI registered. Nothing shared here is investment advice or a recommendation to buy or sell securities. Market investments involve risk; please do your own research.</div>
+      <div class="rule"></div>
+      <div class="disclaimer" id="privacy">Privacy Policy · Information shared through Telegram is subject to Telegram's privacy practices.</div>
+      <div class="disclaimer" id="terms">Terms of Service · Use the content for educational purposes only.</div>
+    </footer>
+  </main>
+</body>
+</html>
+'''
+
+out = Path("/mnt/data/index.html")
+out.write_text(html, encoding="utf-8")
+print("Complete compact landing page saved as index.html")
